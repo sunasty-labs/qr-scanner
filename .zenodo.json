@@ -4,7 +4,7 @@
   "creators": [
     {
       "name": "Sulyan, Bastien",
-      "affiliation": "Sunasty"
+      "affiliation": "Sunasty Labs"
     }
   ],
   "access_right": "open",
@@ -17,12 +17,12 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://sunasty.com",
+      "identifier": "https://sunasty.com/qr-scan/",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
     {
-      "identifier": "https://github.com/bsulyan/sunasty-qr-scanner",
+      "identifier": "https://github.com/sunasty-labs/qr-scanner",
       "relation": "isDerivedFrom",
       "scheme": "url"
     }

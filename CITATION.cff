@@ -3,12 +3,12 @@ message: "If you use this software, please cite it as below."
 authors:
   - family-names: "Sulyan"
     given-names: "Bastien"
-    affiliation: "Sunasty"
+    affiliation: "Sunasty Labs"
 title: "sunasty-qr-scanner"
-version: 1.0.0
-date-released: 2026-10-24
-url: "https://sunasty.com"
-repository-code: "https://github.com/bsulyan/sunasty-qr-scanner"
+version: 1.0.1
+date-released: 2026-11-29
+url: "https://sunasty.com/qr-scan/"
+repository-code: "https://github.com/sunasty-labs/qr-scanner"
 license: MIT
 keywords:
   - "chrome-extension"

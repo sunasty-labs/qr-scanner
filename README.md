@@ -62,7 +62,7 @@ Runs the Node unit test suite (TOTP RFC 6238 vectors, payload parser, multi-QR t
 
 ## Note en français
 
-Extension Chrome (Manifest V3) permettant de scanner et de générer des codes QR localement dans le navigateur (capture de l'onglet actif, sélection de zone sur la page, import d'image, caméra, décodage multi-QR, codes 2FA TOTP, Wi-Fi, vCard et export PNG/SVG). Retrouvez également la version web sur [sunasty.com/qr-scan](https://sunasty.com/qr-scan/) et [sunasty.com/qr-code](https://sunasty.com/qr-code/).
+Extension Chrome (Manifest V3) permettant de scanner et de générer des codes QR localement dans le navigateur (capture de l'onglet actif, sélection de zone sur la page, import d'image, caméra, décodage multi-QR, codes 2FA TOTP, Wi-Fi, vCard et export PNG/SVG). retrouvez également la version web sur [sunasty.com/qr-scan/](https://sunasty.com/qr-scan/) et [sunasty.com/qr-code/](https://sunasty.com/qr-code/).
 
 ## License
 
