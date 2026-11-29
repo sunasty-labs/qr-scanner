@@ -211,6 +211,7 @@ async function runPlaywrightE2E(multiCanvas) {
     assert.match(totpText?.trim() || '', /^\d{3}\s\d{3}$/);
 
     await page.click('#btn-select-area');
+    await page.locator('#crop-workspace').waitFor({ state: 'visible', timeout: 5000 });
     assert.equal(await page.locator('#crop-workspace').isVisible(), true);
     await page.click('#btn-close-crop');
 
