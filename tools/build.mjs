@@ -12,7 +12,8 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = resolve(__dirname, '..');
 const SRC_DIR = join(ROOT_DIR, 'src');
 const DIST_DIR = join(ROOT_DIR, 'dist');
-const ZIP_PATH = join(DIST_DIR, 'sunasty-qr-scanner-v1.0.1.zip');
+const PKG_VERSION = JSON.parse(readFileSync(join(ROOT_DIR, 'package.json'), 'utf8')).version;
+const ZIP_PATH = join(DIST_DIR, `sunasty-qr-scanner-v${PKG_VERSION}.zip`);
 
 const ICON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <rect x="6" y="6" width="116" height="116" rx="24" fill="#0f172a"/>
@@ -76,7 +77,7 @@ export async function buildExtension() {
     manifest_version: 3,
     name: '__MSG_extName__',
     description: '__MSG_extDescription__',
-    version: '1.0.1',
+    version: PKG_VERSION,
     default_locale: 'en',
     homepage_url: 'https://sunasty.com/qr-scan/',
     author: 'Bastien Sulyan (Ulysan)',

@@ -10059,7 +10059,7 @@
       const protocol = parsed.protocol.toLowerCase();
       const hostname = parsed.hostname;
       const isInsecureHttp = protocol === "http:";
-      const isRawIp = /^\d{1,3}(?:\.\d{1,3}){3}$/.test(hostname) || hostname.startsWith("[") || /^[0-9a-f:]+$/i.test(hostname);
+      const isRawIp = /^\d{1,3}(?:\.\d{1,3}){3}$/.test(hostname) || hostname.startsWith("[") || hostname.includes(":") && /^[0-9a-f:]+$/i.test(hostname);
       const pathAndQuery = parsed.pathname === "/" && !parsed.search && !parsed.hash ? "" : `${parsed.pathname}${parsed.search}${parsed.hash}`;
       return {
         valid: true,
